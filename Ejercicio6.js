@@ -1,7 +1,9 @@
-var kilometros=parseInt(Math.random()*100);
-var horas=parseInt(Math.random()*1);
-var velocidad=kilometros/horas;
+function calcularVelocidad(kilometros, horas) {
+    let velocidad = kilometros / horas;
+    velocidad = parseInt(velocidad);
+    kilometros = parseInt(kilometros);
+    horas = parseInt(horas);
+    return velocidad;
+} 
 
-
-
-console.log("la velocidad es: " + kilometros/horas)
+console.log("La velocidad es: " + calcularVelocidad(500, 1.5) + " km/h");
