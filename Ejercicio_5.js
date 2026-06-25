@@ -1,5 +1,5 @@
 function calcularVelocidad(kilometros, horas) {
-    let velocidad = kilometros / horas;
+    let velocidad = (kilometros / horas);
     velocidad = parseInt(velocidad);
     kilometros = parseInt(kilometros);
     horas = parseInt(horas);
