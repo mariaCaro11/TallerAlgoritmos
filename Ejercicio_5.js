@@ -1,9 +1,6 @@
-function calcularVelocidad(kilometros, horas) {
-    let velocidad = (kilometros / horas);
-    velocidad = parseInt(velocidad);
-    kilometros = parseInt(kilometros);
-    horas = parseInt(horas);
-    return velocidad;
-} 
+function calcularVelocidad(distancia, tiempo) {
+let velocidad = distancia / tiempo;
+return velocidad;
+}
 
-console.log("La velocidad es: " + calcularVelocidad(500, 1.5) + " km/h");
+console.log(calcularVelocidad(152, 2.0) + " km/h");

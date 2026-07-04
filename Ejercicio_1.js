@@ -14,4 +14,4 @@ function sumaNumeros(numero1, numero2, numero3) {
     return resultado;
 }
 
-console.log(sumaNumeros(35, 21, 58));     
+console.log(sumaNumeros(35, 21, 58));
